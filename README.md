@@ -1,7 +1,8 @@
-# artigos-demencia
+# estagiomultimodal
 
-Script para baixar, validar e organizar os artigos de um projeto sobre demência:
-sistema especialista com ML tabular, PLN clínico em português e CNN 3D em RM cerebral.
+Projeto de estágio sobre demência: sistema especialista com ML tabular, PLN clínico em
+português e CNN 3D em RM cerebral. Este repositório reúne o script que baixa, valida e
+organiza os artigos de referência, mais o status de cada PDF e o guia de leitura.
 
 ## O que faz
 
