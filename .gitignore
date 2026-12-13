@@ -1,0 +1,12 @@
+# PDFs baixados pelo script (conteudo de terceiros; nao redistribuir)
+artigos_demencia/**/*.pdf
+
+# Pacotes de imagens do projeto (grandes demais para o repositorio)
+*.zip
+
+# Artefatos locais
+__pycache__/
+*.pyc
+*.part
+Thumbs.db
+.DS_Store
